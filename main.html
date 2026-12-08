@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- тег для адаптивности -->
+  <title>Студия «Дыхание» — йога и пилатес</title>
+  <link rel="stylesheet" href="css/style.css"> <!-- подключение css -->
+</head>
+<body>
+<!-- ШАПКА САЙТА -->
+<header class="site-header">
+  <div class="container header-row">
+    <!-- логотип-ссылка -->
+    <a class="logo" href="main.html">Студия <span>«Дыхание»</span></a>
+    <!-- блок навигации -->
+    <nav class="nav" id="main-nav">
+      <ul>
+        <li><a href="main.html" class="active">Главная</a></li>
+        <li><a href="classes.html">Занятия</a></li>
+        <li><a href="info.html">Информация</a></li>
+        <li><a href="booking.html">Записаться</a></li>
+        <li><a href="about.html">О студенте</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- основной контент страницы -->
+<!-- секция 1: главный экран (Hero) -->
+<main>
+  <section class="hero container">
+    <h1>Йога и пилатес для тела и ума</h1>
+    <p>Небольшие группы, внимательные тренеры и атмосфера тишины в центре города. Подберём практику под ваш уровень и задачу.</p>
+    <!-- контейнер для кнопок (выстраивает их в ряд с помощью flexbox) -->
+    <div class="hero-actions">
+     <div class="hero-actions">
+     <!-- обе кнопки используют класс btn (базовые стили) и btn-secondary (прозрачный фон с обводкой) -->
+  <a class="btn btn-secondary" href="booking.html">Записаться на занятие</a>
+  <a class="btn btn-secondary" href="classes.html">Смотреть расписание</a>
+   </div>
+    </div>
+  </section>
+
+   <!-- секция 2: преимущества ("почему к нам") -->
+  <section class="section container">
+    <h2>Почему к нам?</h2>
+    <p class="section-intro">Мы помогаем встроить практику в повседневность — без перегрузки и спешки.</p>
+    <!-- сетка преимуществ -->
+    <div class="benefits">
+      <!-- карточка преимущества. внутри: квадратик с цифрой (benefit-icon), заголовок (h3) и текст (p) -->
+      <div class="benefit"><div class="benefit-icon">01</div><h3>Малые группы</h3><p>До 8 человек — тренер видит каждого.</p></div>
+      <div class="benefit"><div class="benefit-icon">02</div><h3>Все уровни</h3><p>Начинающие и продолжающие занимаются в комфортном темпе.</p></div>
+      <div class="benefit"><div class="benefit-icon">03</div><h3>Тихая студия</h3><p>Просторный зал с видом во внутренний двор.</p></div>
+      <div class="benefit"><div class="benefit-icon">04</div><h3>Гибкий график</h3><p>Утренние и вечерние занятия 7 дней в неделю.</p></div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
